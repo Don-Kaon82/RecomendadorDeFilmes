@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+LinearLayout é um container que organiza os elementos
+em linha ou coluna.
+-->
+
+<!-- largura ocupa toda a tela -->
+<!-- altura ocupa toda a tela -->
+<!-- organiza os elementos um abaixo do outro -->
+<!-- espaço interno nas bordas -->
+<!-- centraliza os elementos na tela -->
+
+<LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <!-- Título do aplicativo -->
+    <TextView
+        android:id="@+id/textTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recomendador de Filmes"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Campo onde o usuário digita a idade -->
+    <EditText
+        android:id="@+id/editIdade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Digite sua idade"
+        android:inputType="number"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Botão que executa a recomendação -->
+    <Button
+        android:id="@+id/botaoRecomendar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ver recomendação"/>
+
+    <!-- Texto onde aparecerá a recomendação -->
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:layout_marginTop="30dp"/>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:srcCompat="@tools:sample/avatars" />
+
+</LinearLayout>
